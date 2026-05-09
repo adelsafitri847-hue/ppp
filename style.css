@@ -1,0 +1,189 @@
+/* ===================================== */
+/* NAVBAR ACTIVE */
+/* ===================================== */
+
+.nav-link.active{
+  color:#e60012;
+}
+
+.nav-link.active::after{
+  width:100%;
+}
+
+/* ===================================== */
+/* DESKRIPSI MOBIL */
+/* ===================================== */
+
+.deskripsi-mobil{
+  color:#666;
+  line-height:1.7;
+  margin:15px 0;
+  font-size:14px;
+}
+
+/* ===================================== */
+/* REVIEW */
+/* ===================================== */
+
+.review{
+  padding:90px 7%;
+  background:#f5f7fb;
+}
+
+.review-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+  gap:30px;
+}
+
+.review-card{
+  background:white;
+  padding:30px;
+  border-radius:25px;
+  text-align:center;
+  box-shadow:0 8px 25px rgba(0,0,0,0.08);
+  transition:0.4s;
+}
+
+.review-card:hover{
+  transform:translateY(-10px);
+}
+
+.review-card img{
+  width:90px;
+  height:90px;
+  border-radius:50%;
+  object-fit:cover;
+  margin-bottom:20px;
+  border:4px solid #e60012;
+}
+
+.review-card h3{
+  margin-bottom:10px;
+}
+
+.bintang{
+  color:#ffb400;
+  font-size:20px;
+  margin-bottom:15px;
+}
+
+.review-card p{
+  color:#666;
+  line-height:1.7;
+}
+
+/* ===================================== */
+/* KOMENTAR */
+/* ===================================== */
+
+.komentar{
+  padding:90px 7%;
+  background:white;
+}
+
+.komentar-form{
+  max-width:700px;
+  margin:auto;
+}
+
+.komentar-form input,
+.komentar-form textarea{
+  width:100%;
+  padding:18px;
+  border:none;
+  background:#f5f5f5;
+  border-radius:18px;
+  margin-bottom:20px;
+  font-size:15px;
+}
+
+.komentar-form textarea{
+  height:180px;
+  resize:none;
+}
+
+.komentar-form button{
+  width:100%;
+  padding:16px;
+  border:none;
+  border-radius:50px;
+  background:#e60012;
+  color:white;
+  font-size:16px;
+  font-weight:600;
+  cursor:pointer;
+}
+
+/* ===================================== */
+/* MOBILE RESPONSIVE */
+/* ===================================== */
+
+@media(max-width:900px){
+
+  nav ul{
+    position:fixed;
+    top:0;
+    right:-100%;
+    width:75%;
+    height:100vh;
+    background:white;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    gap:30px;
+    transition:0.4s;
+    box-shadow:-5px 0 20px rgba(0,0,0,0.1);
+  }
+
+  nav ul.active{
+    right:0;
+  }
+
+  .menu-toggle{
+    display:block;
+    font-size:30px;
+    cursor:pointer;
+    z-index:1001;
+  }
+
+  .overlay{
+    text-align:center;
+    align-items:center;
+    padding:0 5%;
+  }
+
+  .overlay h2{
+    font-size:38px;
+  }
+
+  .hero-btns{
+    justify-content:center;
+  }
+
+}
+
+@media(max-width:600px){
+
+  .hero{
+    height:80vh;
+  }
+
+  .overlay h2{
+    font-size:30px;
+  }
+
+  .overlay p{
+    font-size:14px;
+  }
+
+  .review-card{
+    padding:25px;
+  }
+
+  .komentar-form input,
+  .komentar-form textarea{
+    font-size:14px;
+  }
+
+}
